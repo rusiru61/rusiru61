@@ -1,7 +1,7 @@
 <!-- Header typing animation -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=2nd+Year+BSc+IT+%40+University+of+Moratuwa;Building+a+Vector+Database+from+Scratch;Learning+in+Public+%7C+Open+to+Internships" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=2nd+Year+BSc+IT+%40+University+of+Moratuwa;Full-Stack+Developer;Building+Things+End-to-End" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,47 +19,23 @@
 
 I'm a **2nd-year BSc Information Technology** undergraduate at the **University of Moratuwa**, Sri Lanka.
 
-- 🔭 Currently building a **vector database from scratch** (Flat → IVF → HNSW) with benchmarks
-- 🌱 Learning in public — every design decision documented
 - 🛠 I like building **full-stack systems end-to-end**: React frontend, FastAPI backend, Docker, CI/CD
-- 🎯 **Looking for internship opportunities** in backend / full-stack / AI infrastructure
+- 🌱 Learning in public — every design decision documented
 - 📍 Based in Sri Lanka · open to remote
 
 ---
 
-## 🔨 Currently Building
-
-### Vector Database from Scratch
-
-A minimal ANN (Approximate Nearest Neighbor) index library in Python, built to understand how vector search actually works under the hood.
-
-| Stage | Status |
-|---|---|
-| Flat index (brute force) | ✅ Done |
-| IVF index (k-means + inverted file) | 🔄 In progress |
-| HNSW index (hierarchical graph) | ⏳ Planned |
-| Benchmark report (recall@10, P99 latency, build time) | ⏳ Planned |
-| Persistence + metadata filtering | ⏳ Planned |
-
-> Scope: in-memory index library → persistence + filtering + query interface. Not a distributed database. Zero-cost, Python only.
-
----
-
-## 🚀 Featured Project
+## 🚀 Projects
 
 ### [uom-lost-found](https://github.com/rusiru61/uom-lost-found)
 
-A full-stack **Lost & Found** platform for the University of Moratuwa.
+A full-stack Lost & Found platform for the University of Moratuwa.
 
-| Layer | Stack |
-|---|---|
-| **Frontend** | React, Vite, Tailwind CSS v4, React Router, Axios, Framer Motion |
-| **Backend** | FastAPI, Motor (async MongoDB), Pydantic, JWT, passlib (bcrypt), slowapi |
-| **Data** | MongoDB Atlas |
-| **Services** | Cloudinary (images), Brevo (email) |
-| **Testing** | pytest (backend), Vitest + Testing Library (frontend) |
-| **DevOps** | Docker, docker-compose, GitHub Actions |
-| **Hosting** | Cloudflare (frontend), SnapDeploy (backend), Atlas — all on free tiers |
+**Stack:** React · Vite · Tailwind CSS v4 · FastAPI · MongoDB Atlas · Docker · GitHub Actions · Cloudinary · Brevo
+
+---
+
+<!-- Add more projects here as you build them -->
 
 ---
 
@@ -74,7 +50,6 @@ A full-stack **Lost & Found** platform for the University of Moratuwa.
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
@@ -88,7 +63,7 @@ A full-stack **Lost & Found** platform for the University of Moratuwa.
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rusiru61&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+  <img src="https://streak-stats.demolab.com/?user=rusiru61&theme=tokyonight&hide_border=true" alt="GitHub Streak">
 </p>
 
 ---
@@ -99,8 +74,6 @@ A full-stack **Lost & Found** platform for the University of Moratuwa.
   <img src="https://raw.githubusercontent.com/rusiru61/rusiru61/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </p>
 
-> To activate the snake, you need to add a GitHub Actions workflow. See **Step 3** below.
-
 ---
 
 ## 📫 Connect
@@ -108,9 +81,3 @@ A full-stack **Lost & Found** platform for the University of Moratuwa.
 - **Email**: [weraheraweerasekara@gmail.com](mailto:weraheraweerasekara@gmail.com)
 - **LinkedIn**: [yashith-rusiru](https://www.linkedin.com/in/yashith-rusiru-a19398399)
 - **GitHub**: [rusiru61](https://github.com/rusiru61)
-
----
-
-<p align="center">
-  <i>Open to internship opportunities — backend, full-stack, or AI infrastructure.</i>
-</p>
