@@ -1,7 +1,7 @@
 <!-- Header typing animation -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=2nd+Year+BSc+IT+%40+University+of+Moratuwa;Full-Stack+Developer;Building+Things+End-to-End" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3500&pause=1000&color=22C55E&background=0D1117&center=true&vCenter=true&multiline=false&width=700&height=70&lines=%24+whoami;2nd+Year+BSc+IT+%40+University+of+Moratuwa;Full-Stack+Developer;Building+Things+End-to-End" alt="Typing SVG" />
   </a>
 </p>
 
