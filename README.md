@@ -63,7 +63,7 @@ A full-stack Lost & Found platform for the University of Moratuwa.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rusiru61&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+  <img src="https://streak-stats.demolab.com/?user=rusiru61&theme=tokyonight&hide_border=true&hide_current_streak=true&hide_longest_streak=true" alt="GitHub Streak">
 </p>
 
 ---
