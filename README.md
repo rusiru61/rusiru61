@@ -24,7 +24,7 @@ The graph above shows how often I build
 
 <img src="assets/languages.svg" width="100%" alt="Languages">
 
-<br><br>
+<br>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
