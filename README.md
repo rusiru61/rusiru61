@@ -26,9 +26,9 @@ I like turning ideas into useful software, learning in public,<br>and collaborat
 
 <img src="assets/activity.svg" width="100%" alt="Contributions in the last year">
 
-<br><br>
+<br>
 
-The graph above shows how often I build. Below is what I build with.
+The graph above shows how often I build.
 
 <br>
 
