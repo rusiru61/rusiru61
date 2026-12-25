@@ -26,10 +26,10 @@ def save(name, h, title, body):
     open(f"assets/{name}.svg", "w", encoding="utf-8").write(svg)
 
 def header():
-    svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">'
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="840" height="110" viewBox="0 0 840 110" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">'
         '<style>.n{fill:#e6edf3}@media(prefers-color-scheme:light){.n{fill:#1f2328}}</style>'
-        '<text class="n" x="420" y="74" font-size="62" font-weight="800">Yashith Rusiru</text>'
-        '<rect x="370" y="96" width="100" height="4" rx="2" fill="#f2cc60"/>')
+        '<text class="n" x="420" y="66" font-size="52" font-weight="800">Yashith Rusiru</text>'
+        '<rect x="370" y="88" width="100" height="4" rx="2" fill="#f2cc60"/></svg>')
     os.makedirs("assets", exist_ok=True)
     open("assets/header.svg", "w", encoding="utf-8").write(svg)
 
