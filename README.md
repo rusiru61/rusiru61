@@ -7,14 +7,6 @@
 I like turning ideas into useful software, learning in public,<br>and collaborating with great people.
 
 <p>
-  <img src="https://img.shields.io/badge/Developer-7c3aed?style=for-the-badge" alt="Developer">
-  <img src="https://img.shields.io/badge/Open_Source-6d28d9?style=for-the-badge" alt="Open Source">
-  <img src="https://img.shields.io/badge/Building-0369a1?style=for-the-badge" alt="Building">
-  <img src="https://img.shields.io/badge/Learning-0e7490?style=for-the-badge" alt="Learning">
-  <img src="https://img.shields.io/badge/Shipping-0f766e?style=for-the-badge" alt="Shipping">
-</p>
-
-<p>
   <a href="https://github.com/rusiru61"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/yashith-rusiru-a19398399"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:weraheraweerasekara@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
