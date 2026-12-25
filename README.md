@@ -1,19 +1,17 @@
 <div align="center">
 
-# Yashith Rusiru
-
-### A developer who builds in public.
+<img src="assets/header.svg" width="100%" alt="Yashith Rusiru, a developer who builds in public">
 
 I like turning ideas into useful software, learning in public,<br>and collaborating with great people.
 
 2nd-year BSc IT undergraduate at the University of Moratuwa, Sri Lanka · Open to remote
 
 <p>
-  <img src="https://img.shields.io/badge/Developer-0d1117?style=for-the-badge&labelColor=a78bfa&color=0d1117" alt="Developer">
-  <img src="https://img.shields.io/badge/Open_Source-0d1117?style=for-the-badge&labelColor=8b5cf6&color=0d1117" alt="Open Source">
-  <img src="https://img.shields.io/badge/Building-0d1117?style=for-the-badge&labelColor=38bdf8&color=0d1117" alt="Building">
-  <img src="https://img.shields.io/badge/Learning-0d1117?style=for-the-badge&labelColor=22d3ee&color=0d1117" alt="Learning">
-  <img src="https://img.shields.io/badge/Shipping-0d1117?style=for-the-badge&labelColor=2dd4bf&color=0d1117" alt="Shipping">
+  <img src="https://img.shields.io/badge/Developer-7c3aed?style=for-the-badge" alt="Developer">
+  <img src="https://img.shields.io/badge/Open_Source-6d28d9?style=for-the-badge" alt="Open Source">
+  <img src="https://img.shields.io/badge/Building-0369a1?style=for-the-badge" alt="Building">
+  <img src="https://img.shields.io/badge/Learning-0e7490?style=for-the-badge" alt="Learning">
+  <img src="https://img.shields.io/badge/Shipping-0f766e?style=for-the-badge" alt="Shipping">
 </p>
 
 <p>
@@ -26,9 +24,9 @@ I like turning ideas into useful software, learning in public,<br>and collaborat
 
 <img src="assets/activity.svg" width="100%" alt="Contributions in the last year">
 
-<br>
+<br><br>
 
-The graph above shows how often I build.
+The graph above shows how often I build. Below is what I build with.
 
 <br>
 
@@ -48,7 +46,9 @@ The graph above shows how often I build.
 
 <br>
 
----
+</div>
+
+## Projects
 
 ### 🔍 UoM Lost & Found
 
@@ -60,5 +60,3 @@ built end to end with a React frontend and a FastAPI backend.
 <sub><code>React</code> <code>FastAPI</code> <code>MongoDB Atlas</code> <code>Docker</code> <code>GitHub Actions</code></sub>
 
 <a href="https://github.com/rusiru61/uom-lost-found"><b>View the code →</b></a>
-
-</div>
