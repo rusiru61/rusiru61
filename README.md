@@ -1,47 +1,54 @@
 <div align="center">
 
-👋 Hey, I'm **Yashith Rusiru**
+# Yashith Rusiru
 
-# A developer<br>who builds in public.
+### A developer who builds in public.
 
 I like turning ideas into useful software, learning in public,<br>and collaborating with great people.
 
 2nd-year BSc IT undergraduate at the University of Moratuwa, Sri Lanka · Open to remote
 
 <p>
-  <img src="https://img.shields.io/badge/Developer-0d1117?style=for-the-badge&labelColor=a78bfa&color=0d1117" alt="Developer">
-  <img src="https://img.shields.io/badge/Open_Source-0d1117?style=for-the-badge&labelColor=8b5cf6&color=0d1117" alt="Open Source">
-  <img src="https://img.shields.io/badge/Building-0d1117?style=for-the-badge&labelColor=38bdf8&color=0d1117" alt="Building">
-  <img src="https://img.shields.io/badge/Learning-0d1117?style=for-the-badge&labelColor=22d3ee&color=0d1117" alt="Learning">
-  <img src="https://img.shields.io/badge/Shipping-0d1117?style=for-the-badge&labelColor=2dd4bf&color=0d1117" alt="Shipping">
+  <img src="https://img.shields.io/badge/Developer-dbeafe?style=flat-square" height="24" alt="Developer">
+  <img src="https://img.shields.io/badge/Open_Source-dbeafe?style=flat-square" height="24" alt="Open Source">
+  <img src="https://img.shields.io/badge/Building-dbeafe?style=flat-square" height="24" alt="Building">
+  <img src="https://img.shields.io/badge/Learning-dbeafe?style=flat-square" height="24" alt="Learning">
+  <img src="https://img.shields.io/badge/Shipping-dbeafe?style=flat-square" height="24" alt="Shipping">
 </p>
 
 <p>
-  <a href="https://github.com/rusiru61"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/yashith-rusiru-a19398399"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:weraheraweerasekara@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/rusiru61"><img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=a5d8ff" height="24" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/yashith-rusiru-a19398399"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=a5d8ff" height="24" alt="LinkedIn"></a>
+  <a href="mailto:weraheraweerasekara@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=a5d8ff" height="24" alt="Email"></a>
 </p>
 
 ---
 
-<img src="assets/activity.svg" width="100%" alt="activity">
+<img src="assets/activity.svg" width="100%" alt="Contributions in the last year">
 
-<img src="assets/numbers.svg" width="100%" alt="numbers">
+<br><br>
 
-<img src="assets/languages.svg" width="100%" alt="languages">
+The graph above shows how often I build. Below is what I build with.
 
-<a href="https://github.com/rusiru61?tab=repositories"><img src="assets/projects.svg" width="100%" alt="projects"></a>
+<br>
+
+<img src="assets/languages.svg" width="100%" alt="Languages">
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=a5d8ff" height="24" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=a5d8ff" height="24" alt="FastAPI">
+  <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=a5d8ff" height="24" alt="React">
+  <img src="https://img.shields.io/badge/Vite-161b22?style=flat-square&logo=vite&logoColor=a5d8ff" height="24" alt="Vite">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=a5d8ff" height="24" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=a5d8ff" height="24" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=a5d8ff" height="24" alt="Docker">
+  <img src="https://img.shields.io/badge/GitHub_Actions-161b22?style=flat-square&logo=githubactions&logoColor=a5d8ff" height="24" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=a5d8ff" height="24" alt="Git">
 </p>
+
+<br>
+
+**UoM Lost & Found** is a full-stack web app I built to help people at the University of Moratuwa report and find lost items.<br>
+It uses React, FastAPI and MongoDB Atlas, with Docker and GitHub Actions.
 
 </div>
