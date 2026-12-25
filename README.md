@@ -18,7 +18,7 @@ I like turning ideas into useful software, learning in public,<br>and collaborat
 
 <br>
 
-The graph above shows how often I build
+<i>The graph above shows how often I build</i>
 
 <br>
 
