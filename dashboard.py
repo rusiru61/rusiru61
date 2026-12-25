@@ -31,7 +31,7 @@ def build(u):
     weeks = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in cal["weeks"]]
     top = max(weeks + [1])
     bars = "".join(f'<rect class="b" style="animation-delay:{i*.02:.2f}s" x="{30+i*14.7:.1f}" '
-        f'y="{170-max(2,n/top*100):.1f}" width="10" height="{max(2,n/top*100):.1f}" fill="{"#a5d8ff" if n==top else "#6f9fc4"}"/>'
+        f'y="{170-max(2,n/top*100):.1f}" width="10" height="{max(2,n/top*100):.1f}" fill="{"#f2cc60" if n==top else "#8a7434"}"/>'
         for i, n in enumerate(weeks))
     save("activity", 195, f'{cal["totalContributions"]:,} contributions in the last year', bars)
 
@@ -45,7 +45,7 @@ def build(u):
     total = sum(v[0] for _, v in best) or 1
     body, x = "", 30.0
     for i, (n, (size, _)) in enumerate(best):
-        color = ["#a5d8ff","#7fb8e6","#5e96c4","#47759c","#345773","#263f54"][i]
+        color = ["#f2cc60","#c9a94f","#a0873f","#776530","#554a2a","#3a3524"][i]
         w = size / total * 780
         body += f'<rect x="{x:.1f}" y="58" width="{w:.1f}" height="18" fill="{color}"/>'
         x += w
