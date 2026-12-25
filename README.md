@@ -56,8 +56,7 @@ The graph above shows how often I build
 
 *Helping people at the University of Moratuwa get their things back.*
 
-A full-stack web app for reporting and finding lost items,<br>
-built end to end with a React frontend and a FastAPI backend.
+A full-stack web app for reporting and finding lost items, built end to end with a React frontend and a FastAPI backend.
 
 <p>
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
