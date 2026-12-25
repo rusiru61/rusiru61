@@ -12,7 +12,7 @@ def fetch():
         {"Authorization": "bearer " + os.environ["GITHUB_TOKEN"]})
     return json.load(urllib.request.urlopen(req))["data"]["user"]
 
-def text(x, y, s, size=18, color="#ffffff", extra=""):
+def text(x, y, s, size=15, color="#ffffff", extra=""):
     return f'<text x="{x}" y="{y}" font-size="{size}" class="t" fill="{color}" {extra}>{escape(str(s))}</text>'
 
 def save(name, h, title, body):
@@ -21,7 +21,7 @@ def save(name, h, title, body):
         '<style>@media(prefers-color-scheme:light){.t{fill:#1f2328}}.b{animation:up 1s ease-out both;transform-box:fill-box;transform-origin:bottom}'
         '@keyframes up{from{transform:scaleY(0)}}</style>'
         f'<rect x="0.5" y="0.5" width="839" height="{h-1}" rx="10" fill="none" stroke="#30363d"/>'
-        + text(30, 36, title, 22, extra='font-weight="600"') + body + '</svg>')
+        + text(30, 36, title, 20, extra='font-weight="600"') + body + '</svg>')
     os.makedirs("assets", exist_ok=True)
     open(f"assets/{name}.svg", "w", encoding="utf-8").write(svg)
 
