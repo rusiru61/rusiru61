@@ -2,9 +2,9 @@
 
 <img src="assets/header.svg" width="100%" alt="Yashith Rusiru">
 
-<h3>2nd-year BSc IT undergraduate at the University of Moratuwa, Sri Lanka</h3>
+<h2>2nd-year BSc IT undergraduate at the University of Moratuwa, Sri Lanka</h2>
 
-I like turning ideas into useful software, learning in public,<br>and collaborating with great people.
+<h4>I like turning ideas into useful software, learning in public,<br>and collaborating with great people.</h4>
 
 <p>
   <img src="https://img.shields.io/badge/Developer-7c3aed?style=for-the-badge" alt="Developer">
