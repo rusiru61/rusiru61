@@ -12,7 +12,7 @@ def fetch():
         {"Authorization": "bearer " + os.environ["GITHUB_TOKEN"]})
     return json.load(urllib.request.urlopen(req))["data"]["user"]
 
-def text(x, y, s, size=14, color="#c9d1d9", extra=""):
+def text(x, y, s, size=14, color="#8b949e", extra=""):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" {extra}>{escape(str(s))}</text>'
 
 def save(name, h, title, body):
@@ -20,12 +20,22 @@ def save(name, h, title, body):
         'font-family="Segoe UI,Helvetica,Arial,sans-serif">'
         '<style>.b{animation:up 1s ease-out both;transform-box:fill-box;transform-origin:bottom}'
         '@keyframes up{from{transform:scaleY(0)}}</style>'
-        f'<rect x="0.5" y="0.5" width="839" height="{h-1}" rx="10" fill="#0d1117" stroke="#30363d"/>'
+        f'<rect x="0.5" y="0.5" width="839" height="{h-1}" rx="10" fill="none" stroke="#30363d"/>'
         + text(30, 36, title, 15, extra='font-weight="600"') + body + '</svg>')
     os.makedirs("assets", exist_ok=True)
     open(f"assets/{name}.svg", "w", encoding="utf-8").write(svg)
 
+def header():
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">'
+        '<style>.n{fill:#e6edf3}@media(prefers-color-scheme:light){.n{fill:#1f2328}}</style>'
+        '<text class="n" x="420" y="74" font-size="62" font-weight="800">Yashith Rusiru</text>'
+        '<rect x="370" y="96" width="100" height="4" rx="2" fill="#f2cc60"/>'
+        '<text x="420" y="142" font-size="24" fill="#8b949e">A developer who builds in public.</text></svg>')
+    os.makedirs("assets", exist_ok=True)
+    open("assets/header.svg", "w", encoding="utf-8").write(svg)
+
 def build(u):
+    header()
     cal = u["contributionsCollection"]["contributionCalendar"]
     repos = u["repositories"]["nodes"]
     weeks = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in cal["weeks"]]
